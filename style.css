@@ -1,0 +1,82 @@
+.container
+{
+    margin-bottom: 100px;
+}
+.orrange-bg
+{
+    background-color: #fceac8;
+    border-radius: 10px;
+}
+
+.carousel-item
+{
+    padding: 20px 40px;
+}
+.price{
+    color: purple;
+}
+
+.Buy-now-button{
+    background-image: linear-gradient(to bottom, #FF5898 0%, #FF136F 100%);
+    color : #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 25px;
+    cursor: pointer;
+}
+
+.cat1, .cat2, .cat3
+{
+     padding: 10px 30px;
+     border-radius: 10px;    }
+
+.cat1
+{
+    background-color: orangered;
+   
+}
+
+.cat2
+{
+    background-color: #FF136F;
+}
+
+.cat3
+{
+    background-color: aqua;
+}
+
+.catagories h1{
+    color: white;
+}
+
+.catagories img{
+    width: 100px;
+}
+
+.card
+{
+    border: none;
+    border-radius: 10px;
+    box-shadow:  5px  5px 10px lightgray;
+}
+
+.card-footer
+{
+    background-color:rgb(241, 239, 239);
+    border-top: none;
+}
+
+#subscribe
+{
+    background-color: #ffd3e4;
+    height: 300px;
+}
+#subscribe h6{
+    color: gray;
+}
+
+
+footer{
+    text-align: center;
+}
